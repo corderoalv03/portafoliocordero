@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    />
+    <title>Eliezer Cordero — Diseño de producto y desarrollo frontend</title>
+    <meta
+      name="description"
+      content="Portafolio de Eliezer Cordero: diseño de producto y desarrollo frontend en Panamá."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="styles.css"
+    />
+  </head>
+  <body class="lock">
+    <div
+      id="intro"
+      role="img"
+      aria-label="Eliezer Cordero"
+    >
+      <svg viewBox="0 0 100 30">
+        <text
+          class="l1"
+          x="50"
+          y="15"
+          text-anchor="middle"
+        >
+          Eliezer
+        </text>
+        <text
+          class="l1"
+          x="50"
+          y="25"
+          text-anchor="middle"
+        >
+          Cordero
+        </text></svg
+      ><button id="skip">Saltar</button>
+    </div>
+    <div id="cur"></div>
+    <nav>
+      <b>EC.</b>
+      <div>
+        <a href="#proyectos">Proyectos</a><a href="#stack">Stack</a
+        ><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+    <main>
+      <header
+        class="hero"
+        id="inicio"
+      >
+        <div>
+          <small>Panamá · Diseño + Frontend</small>
+          <h1>
+            <span><i>Hola, soy</i></span
+            ><span><i>Eliezer.</i></span>
+          </h1>
+          <p>
+            Diseño y construyo webs que se sienten vivas: claras, rápidas y
+            pensadas para que los negocios vendan.
+          </p>
+          <a
+            class="cta"
+            href="#proyectos"
+            >Ver mis webs ↓</a
+          >
+        </div>
+        <div class="ph">
+          <div
+            class="photo"
+            id="photo"
+          >
+            <img
+              src="assets/eliezer.jpg"
+              alt="Retrato de Eliezer Cordero"
+            />
+          </div>
+          <div class="badge">Disponible ✦</div>
+        </div>
+      </header>
+      <div
+        class="marq"
+        aria-hidden="true"
+      >
+        <div>
+          Diseño de producto <span>✦</span> Frontend <span>✦</span> Webs para
+          negocios <span>✦</span> Diseño de producto <span>✦</span> Frontend
+          <span>✦</span> Webs para negocios <span>✦</span>
+        </div>
+      </div>
+      <section>
+        <h2 class="rv">Lo que puedo hacer por ti</h2>
+        <div class="srv">
+          <div class="rv">
+            <em>01</em>
+            <h3>Diseño de producto</h3>
+            <p>
+              Interfaces claras, sistemas visuales y flujos pensados para el
+              usuario.
+            </p>
+          </div>
+          <div class="rv">
+            <em>02</em>
+            <h3>Desarrollo frontend</h3>
+            <p>Webs responsivas, rápidas y con animaciones cuidadas.</p>
+          </div>
+          <div class="rv">
+            <em>03</em>
+            <h3>Webs para negocios</h3>
+            <p>Catálogos, pedidos por WhatsApp y paneles a la medida.</p>
+          </div>
+          <div class="rv">
+            <em>04</em>
+            <h3>Apps y dashboards</h3>
+            <p>
+              Como Incidex, gestión de incidentes en edificios residenciales.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="proyectos">
+        <h2 class="rv">Webs que he creado</h2>
+        <div
+          class="tog rv"
+          role="group"
+          aria-label="Tipo de vista"
+        >
+          <button
+            data-m="d"
+            class="on"
+          >
+            🖥 Escritorio</button
+          ><button data-m="m">📱 Móvil</button>
+        </div>
+        <div
+          class="grid"
+          id="grid"
+          data-mode="d"
+        ></div>
+      </section>
+      <section id="stack">
+        <h2 class="rv">Mi stack</h2>
+        <div class="rain rv">
+          <canvas
+            id="rain"
+            role="img"
+            aria-label="Logos de mis herramientas: Vercel, GitHub, React, Next.js, Expo, HTML, JavaScript, Supabase, MySQL y SQLite"
+          ></canvas
+          ><button
+            id="drop"
+            class="pill"
+          >
+            Soltar de nuevo ↻
+          </button>
+        </div>
+      </section>
+      <section
+        id="sobre-mi"
+        class="about"
+      >
+        <h2 class="rv">Sobre mí</h2>
+        <div class="rv">
+          <p>
+            Soy Eliezer Cordero, de Panamá. Combino diseño de producto con
+            desarrollo frontend para llevar ideas de un boceto a una web real
+            que los clientes puedan usar desde el primer día.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer id="contacto">
+      <a
+        class="big"
+        href="https://wa.me/50764193852"
+        target="_blank"
+        rel="noopener"
+        >Hablemos →</a
+      >
+      <div class="ct">
+        <a
+          class="pill"
+          href="https://wa.me/50764193852"
+          target="_blank"
+          rel="noopener"
+          >WhatsApp +507 6419 3852</a
+        ><a
+          class="pill"
+          href="https://www.instagram.com/eliezer_ica/"
+          target="_blank"
+          rel="noopener"
+          >Instagram @eliezer_ica</a
+        >
+      </div>
+      <p>© 2026 Eliezer Cordero · Hecho en Panamá</p>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
