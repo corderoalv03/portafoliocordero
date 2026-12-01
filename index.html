@@ -1,207 +1,32 @@
-<!doctype html>
-<html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width,initial-scale=1"
-    />
-    <title>Eliezer Cordero — Diseño de producto y desarrollo frontend</title>
-    <meta
-      name="description"
-      content="Portafolio de Eliezer Cordero: diseño de producto y desarrollo frontend en Panamá."
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="styles.css"
-    />
-  </head>
-  <body class="lock">
-    <div
-      id="intro"
-      role="img"
-      aria-label="Eliezer Cordero"
-    >
-      <svg viewBox="0 0 100 30">
-        <text
-          class="l1"
-          x="50"
-          y="15"
-          text-anchor="middle"
-        >
-          Eliezer
-        </text>
-        <text
-          class="l1"
-          x="50"
-          y="25"
-          text-anchor="middle"
-        >
-          Cordero
-        </text></svg
-      ><button id="skip">Saltar</button>
-    </div>
-    <div id="cur"></div>
-    <nav>
-      <b>EC.</b>
-      <div>
-        <a href="#proyectos">Proyectos</a><a href="#stack">Stack</a
-        ><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
-      </div>
-    </nav>
-    <main>
-      <header
-        class="hero"
-        id="inicio"
-      >
-        <div>
-          <small>Panamá · Diseño + Frontend</small>
-          <h1>
-            <span><i>Hola, soy</i></span
-            ><span><i>Eliezer.</i></span>
-          </h1>
-          <p>
-            Diseño y construyo webs que se sienten vivas: claras, rápidas y
-            pensadas para que los negocios vendan.
-          </p>
-          <a
-            class="cta"
-            href="#proyectos"
-            >Ver mis webs ↓</a
-          >
-        </div>
-        <div class="ph">
-          <div
-            class="photo"
-            id="photo"
-          >
-            <img
-              src="assets/eliezer.jpg"
-              alt="Retrato de Eliezer Cordero"
-            />
-          </div>
-          <div class="badge">Disponible ✦</div>
-        </div>
-      </header>
-      <div
-        class="marq"
-        aria-hidden="true"
-      >
-        <div>
-          Diseño de producto <span>✦</span> Frontend <span>✦</span> Webs para
-          negocios <span>✦</span> Diseño de producto <span>✦</span> Frontend
-          <span>✦</span> Webs para negocios <span>✦</span>
-        </div>
-      </div>
-      <section>
-        <h2 class="rv">Lo que puedo hacer por ti</h2>
-        <div class="srv">
-          <div class="rv">
-            <em>01</em>
-            <h3>Diseño de producto</h3>
-            <p>
-              Interfaces claras, sistemas visuales y flujos pensados para el
-              usuario.
-            </p>
-          </div>
-          <div class="rv">
-            <em>02</em>
-            <h3>Desarrollo frontend</h3>
-            <p>Webs responsivas, rápidas y con animaciones cuidadas.</p>
-          </div>
-          <div class="rv">
-            <em>03</em>
-            <h3>Webs para negocios</h3>
-            <p>Catálogos, pedidos por WhatsApp y paneles a la medida.</p>
-          </div>
-          <div class="rv">
-            <em>04</em>
-            <h3>Apps y dashboards</h3>
-            <p>
-              Como Incidex, gestión de incidentes en edificios residenciales.
-            </p>
-          </div>
-        </div>
-      </section>
-      <section id="proyectos">
-        <h2 class="rv">Webs que he creado</h2>
-        <div
-          class="tog rv"
-          role="group"
-          aria-label="Tipo de vista"
-        >
-          <button
-            data-m="d"
-            class="on"
-          >
-            🖥 Escritorio</button
-          ><button data-m="m">📱 Móvil</button>
-        </div>
-        <div
-          class="grid"
-          id="grid"
-          data-mode="d"
-        ></div>
-      </section>
-      <section id="stack">
-        <h2 class="rv">Mi stack</h2>
-        <div class="rain rv">
-          <canvas
-            id="rain"
-            role="img"
-            aria-label="Logos de mis herramientas: Vercel, GitHub, React, Next.js, Expo, HTML, JavaScript, Supabase, MySQL y SQLite"
-          ></canvas
-          ><button
-            id="drop"
-            class="pill"
-          >
-            Soltar de nuevo ↻
-          </button>
-        </div>
-      </section>
-      <section
-        id="sobre-mi"
-        class="about"
-      >
-        <h2 class="rv">Sobre mí</h2>
-        <div class="rv">
-          <p>
-            Soy Eliezer Cordero, de Panamá. Combino diseño de producto con
-            desarrollo frontend para llevar ideas de un boceto a una web real
-            que los clientes puedan usar desde el primer día.
-          </p>
-        </div>
-      </section>
-    </main>
-    <footer id="contacto">
-      <a
-        class="big"
-        href="https://wa.me/50764193852"
-        target="_blank"
-        rel="noopener"
-        >Hablemos →</a
-      >
-      <div class="ct">
-        <a
-          class="pill"
-          href="https://wa.me/50764193852"
-          target="_blank"
-          rel="noopener"
-          >WhatsApp +507 6419 3852</a
-        ><a
-          class="pill"
-          href="https://www.instagram.com/eliezer_ica/"
-          target="_blank"
-          rel="noopener"
-          >Instagram @eliezer_ica</a
-        >
-      </div>
-      <p>© 2026 Eliezer Cordero · Hecho en Panamá</p>
-    </footer>
-    <script src="main.js"></script>
-  </body>
-</html>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eliezer Cordero — Diseño de producto y desarrollo frontend</title>
+<meta name="description" content="Portafolio de Eliezer Cordero: diseño de producto y desarrollo frontend en Panamá.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head>
+<body class="lock">
+<div id="intro" role="img" aria-label="Eliezer Cordero"><div class="ib"><svg id="face" viewBox="0 0 470 680" aria-hidden="true"><path pathLength="1" style="animation-delay:0.00s" d="M101 556 L86 562 L80 571 L80 588 L84 604 L93 624 L105 642 L123 661 L135 670 L104 640 L88 614 L82 597 L80 572 L87 562 L102 556"/><path pathLength="1" style="animation-delay:0.04s" d="M367 555 L386 561 L394 569 L398 576 L396 593 L390 610 L377 634 L356 658 L334 674 L333 677 L357 658 L374 639 L387 617 L396 593 L398 576 L392 564 L385 560 L368 556"/><path pathLength="1" style="animation-delay:0.09s" d="M210 466 L215 470 L228 471 L234 468 L249 471 L258 468 L245 471 L237 467 L222 471 L215 470 L211 467"/><path pathLength="1" style="animation-delay:0.14s" d="M164 458 L172 472 L185 481 L172 471 L165 459"/><path pathLength="1" style="animation-delay:0.18s" d="M272 457 L269 462 L262 462 L259 459 L250 465 L241 465 L237 462 L236 458 L234 458 L233 463 L230 465 L217 465 L214 461 L216 465 L233 464 L235 459 L237 463 L241 465 L254 464 L257 460 L269 462 L272 459 L278 463 L272 458"/><path pathLength="1" style="animation-delay:0.22s" d="M172 455 L181 462 L183 460 L188 465 L193 464 L196 460 L201 464 L198 460 L188 464 L183 459 L181 461 L173 455"/><path pathLength="1" style="animation-delay:0.27s" d="M186 446 L184 448 L185 457 L184 449 L186 446 L190 446 L194 452 L196 448 L194 450 L191 446 L187 446"/><path pathLength="1" style="animation-delay:0.32s" d="M280 444 L271 449 L268 445 L259 448 L250 446 L237 450 L220 447 L210 450 L207 447 L201 446 L197 454 L198 449 L203 446 L211 453 L211 449 L214 451 L220 447 L233 451 L236 450 L236 453 L241 448 L252 446 L256 450 L255 456 L256 448 L267 445 L272 453 L271 449 L273 447 L274 449 L280 444 L285 448 L284 445 L281 444"/><path pathLength="1" style="animation-delay:0.36s" d="M153 442 L152 443 L166 443 L167 446 L170 447 L169 451 L165 454 L160 453 L149 445 L159 453 L167 454 L171 447 L174 449 L178 448 L181 452 L179 448 L176 447 L174 449 L166 443 L154 442"/><path pathLength="1" style="animation-delay:0.40s" d="M310 441 L300 442 L300 444 L294 448 L293 446 L293 448 L297 446 L301 454 L303 451 L301 452 L298 446 L302 442 L312 441 L314 444 L317 444 L303 457 L302 462 L294 474 L310 451 L316 446 L321 445 L311 441"/><path pathLength="1" style="animation-delay:0.45s" d="M189 439 L169 443 L189 439 L196 441 L203 439 L218 440 L229 443 L207 439 L199 441 L190 440"/><path pathLength="1" style="animation-delay:0.49s" d="M278 436 L278 438 L263 439 L283 437 L279 437"/><path pathLength="1" style="animation-delay:0.54s" d="M258 398 L268 402 L282 399 L269 402 L259 399"/><path pathLength="1" style="animation-delay:0.58s" d="M184 397 L184 399 L196 402 L214 399 L196 402 L183 398"/><path pathLength="1" style="animation-delay:0.63s" d="M201 393 L191 398 L201 393 L208 393 L223 400 L212 394 L202 393"/><path pathLength="1" style="animation-delay:0.67s" d="M261 392 L248 397 L261 392 L272 396 L273 399 L276 397 L262 392"/><path pathLength="1" style="animation-delay:0.72s" d="M168 386 L153 402 L132 431 L129 438 L129 449 L129 439 L132 432 L151 405 L167 387"/><path pathLength="1" style="animation-delay:0.77s" d="M310 382 L338 416 L345 428 L345 434 L345 428 L341 419 L317 392 L311 382"/><path pathLength="1" style="animation-delay:0.81s" d="M294 374 L307 393 L335 422 L340 435 L335 421 L307 392 L294 375"/><path pathLength="1" style="animation-delay:0.85s" d="M62 370 L72 411 L71 416 L72 411 L63 371"/><path pathLength="1" style="animation-delay:0.90s" d="M288 361 L299 368 L309 380 L298 367 L289 362"/><path pathLength="1" style="animation-delay:0.94s" d="M176 361 L162 375 L151 392 L129 419 L151 393 L162 376 L176 362"/><path pathLength="1" style="animation-delay:0.99s" d="M57 345 L53 358 L54 364 L60 370 L56 366 L53 358 L56 346"/><path pathLength="1" style="animation-delay:1.03s" d="M297 300 L289 307 L283 309 L279 305 L279 307 L283 309 L297 301 L301 306 L308 308 L320 307 L327 303 L330 306 L344 311 L349 309 L344 311 L325 302 L320 307 L308 308 L302 306 L298 301"/><path pathLength="1" style="animation-delay:1.08s" d="M161 296 L139 299 L119 308 L136 300 L161 296 L175 299 L186 304 L189 308 L182 310 L174 303 L169 302 L162 309 L151 310 L147 309 L142 302 L142 304 L134 310 L126 312 L119 311 L126 312 L134 310 L140 305 L147 309 L159 310 L165 308 L170 302 L182 310 L191 308 L187 304 L173 298 L162 296"/><path pathLength="1" style="animation-delay:1.12s" d="M302 295 L290 298 L281 304 L293 297 L318 295 L349 306 L356 306 L350 306 L318 295 L303 295"/><path pathLength="1" style="animation-delay:1.17s" d="M157 291 L156 292 L171 293 L186 299 L172 293 L158 291"/><path pathLength="1" style="animation-delay:1.21s" d="M151 288 L135 291 L119 298 L112 303 L109 310 L117 300 L129 293 L151 288 L161 288 L152 288"/><path pathLength="1" style="animation-delay:1.26s" d="M305 286 L323 286 L337 290 L351 298 L354 303 L352 298 L337 290 L323 286 L306 286"/><path pathLength="1" style="animation-delay:1.30s" d="M304 263 L287 272 L278 272 L272 267 L275 271 L287 272 L304 263 L311 263 L314 266 L314 264 L305 263"/><path pathLength="1" style="animation-delay:1.35s" d="M349 260 L354 266 L363 267 L370 273 L366 277 L354 272 L331 270 L296 274 L331 270 L354 272 L359 276 L367 278 L366 277 L371 273 L364 267 L356 267 L349 261"/><path pathLength="1" style="animation-delay:1.40s" d="M141 255 L116 257 L102 267 L94 277 L101 280 L104 277 L115 274 L129 275 L148 273 L165 275 L148 273 L129 275 L115 274 L101 279 L95 276 L116 257 L141 255 L159 258 L159 256 L177 259 L186 267 L185 272 L187 268 L188 270 L190 269 L192 273 L195 273 L180 260 L165 256 L153 257 L142 255"/><path pathLength="1" style="animation-delay:1.44s" d="M305 254 L280 259 L275 257 L279 260 L285 257 L296 257 L305 254 L316 257 L328 256 L337 260 L339 264 L337 260 L328 256 L316 257 L306 254"/><path pathLength="1" style="animation-delay:1.48s" d="M96 228 L91 239 L80 248 L79 253 L72 263 L64 350 L72 263 L79 254 L80 249 L90 241 L96 229"/><path pathLength="1" style="animation-delay:1.53s" d="M370 224 L371 230 L384 248 L393 266 L398 319 L401 332 L399 339 L401 337 L401 330 L398 319 L395 280 L391 258 L378 241 L370 225"/><path pathLength="1" style="animation-delay:1.57s" d="M97 209 L98 215 L92 223 L93 229 L92 223 L98 215 L98 210"/><path pathLength="1" style="animation-delay:1.62s" d="M364 176 L364 183 L369 191 L368 195 L369 191 L364 183 L364 177"/><path pathLength="1" style="animation-delay:1.67s" d="M326 142 L335 147 L340 147 L346 152 L344 149 L335 147 L327 142"/><path pathLength="1" style="animation-delay:1.71s" d="M159 132 L151 138 L137 140 L124 147 L134 141 L152 138 L163 133 L158 133"/><path pathLength="1" style="animation-delay:1.75s" d="M280 131 L274 133 L281 131 L286 135 L290 134 L315 138 L300 136 L299 133 L298 136 L286 135 L281 131"/><path pathLength="1" style="animation-delay:1.80s" d="M195 129 L188 133 L178 132 L176 134 L163 131 L176 134 L178 132 L188 133 L196 129 L204 131 L222 141 L204 131 L196 129"/><path pathLength="1" style="animation-delay:1.84s" d="M282 126 L281 127 L295 127 L300 131 L297 127 L283 126"/><path pathLength="1" style="animation-delay:1.89s" d="M63 120 L65 121 L57 134 L57 145 L54 148 L51 218 L49 226 L49 160 L52 151 L51 146 L53 144 L52 138 L54 131 L62 120"/><path pathLength="1" style="animation-delay:1.93s" d="M284 86 L282 88 L285 87 L301 101 L285 87"/><path pathLength="1" style="animation-delay:1.98s" d="M248 74 L230 80 L248 74 L258 75 L249 74"/><path pathLength="1" style="animation-delay:2.02s" d="M271 53 L281 61 L285 67 L303 80 L302 78 L305 75 L300 77 L293 73 L272 53"/><path pathLength="1" style="animation-delay:2.07s" d="M235 27 L241 26 L257 32 L274 33 L282 37 L290 37 L305 42 L307 45 L315 45 L334 54 L338 59 L341 59 L362 74 L367 81 L374 98 L374 107 L376 110 L385 112 L388 115 L388 120 L393 130 L393 137 L396 144 L400 146 L400 151 L403 153 L403 162 L408 173 L408 191 L410 193 L413 253 L412 277 L415 279 L404 307 L405 332 L400 366 L402 373 L394 417 L401 374 L404 369 L408 369 L412 365 L413 359 L411 343 L413 348 L412 363 L410 367 L403 370 L400 366 L405 332 L404 307 L413 283 L417 278 L422 280 L428 288 L427 314 L429 328 L422 353 L421 372 L418 384 L420 395 L419 406 L409 421 L405 423 L395 422 L392 424 L378 475 L360 509 L359 539 L363 544 L391 550 L404 558 L420 563 L454 583 L469 588 L468 679 L339 678 L355 666 L377 642 L393 614 L401 590 L402 574 L394 561 L389 556 L361 547 L384 554 L394 562 L402 574 L401 590 L393 613 L377 641 L354 666 L337 679 L139 679 L121 665 L102 645 L91 629 L78 599 L75 584 L75 573 L78 566 L88 556 L106 548 L87 556 L80 562 L75 573 L76 591 L84 616 L99 642 L120 665 L137 678 L0 678 L0 590 L59 561 L81 555 L109 543 L107 509 L91 482 L84 465 L75 427 L73 424 L66 424 L71 422 L63 424 L55 420 L47 409 L45 399 L48 390 L46 357 L38 331 L40 314 L38 291 L40 285 L46 281 L50 282 L61 309 L62 330 L59 344 L61 341 L62 313 L50 283 L51 192 L53 184 L54 149 L57 145 L57 134 L78 102 L83 98 L84 91 L93 83 L96 77 L116 62 L133 56 L144 46 L159 43 L168 38 L187 37 L202 31 L213 31 L216 28 L234 28"/><path pathLength="1" style="animation-delay:2.11s" d="M235 26 L234 28 L215 28 L213 31 L201 31 L200 33 L188 35 L187 37 L168 38 L159 43 L144 46 L138 50 L136 54 L118 62 L115 61 L130 54 L132 51 L130 54 L113 61 L86 83 L95 78 L93 83 L84 91 L83 98 L80 99 L66 120 L64 119 L74 103 L66 116 L55 128 L49 160 L48 241 L50 244 L51 279 L41 283 L38 289 L40 304 L38 331 L45 353 L47 370 L45 401 L47 410 L54 420 L60 424 L73 425 L75 428 L85 468 L98 496 L107 510 L109 541 L104 545 L88 550 L77 556 L58 561 L10 586 L0 587 L0 679 L469 679 L469 586 L455 583 L421 563 L405 558 L392 550 L366 544 L360 540 L360 510 L380 471 L392 426 L410 421 L415 416 L419 407 L423 350 L429 331 L428 287 L423 280 L412 277 L410 193 L408 191 L408 172 L403 162 L403 153 L400 151 L400 146 L396 144 L395 138 L393 137 L393 129 L390 126 L388 114 L376 110 L369 84 L363 75 L356 71 L355 68 L359 69 L372 80 L360 69 L346 62 L339 55 L317 44 L304 40 L298 41 L290 37 L282 37 L279 34 L257 32 L249 28 L236 26"/></svg><svg class="nm" viewBox="18 2 72 26"><text class="l1" x="20" y="15" text-anchor="start">Eliezer</text><text class="l1" x="20" y="25" text-anchor="start">Cordero</text></svg></div><button id="skip">Saltar</button></div>
+<div id="cur"></div>
+<nav><b>EC.</b><div><a href="#proyectos">Proyectos</a><a href="#stack">Stack</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></div></nav>
+<main>
+<header class="hero" id="inicio"><div><small>Nicaragüense emprendiendo en Panamá</small>
+<h1><span><i>Hola, soy</i></span><span><i>Eliezer.</i></span></h1>
+<p>Diseño y construyo webs que se sienten vivas: claras, rápidas y pensadas para que los negocios vendan, apoyándome en las nuevas herramientas de IA.</p>
+<a class="cta" href="#proyectos">Ver mis webs ↓</a></div>
+<div class="ph"><div class="photo" id="photo"><img src="assets/eliezer.jpg" alt="Retrato de Eliezer Cordero"></div><div class="badge">Disponible ✦</div></div></header>
+<div class="marq" aria-hidden="true"><div>Diseño de producto <span>✦</span> Frontend <span>✦</span> Webs para negocios <span>✦</span> Herramientas de IA <span>✦</span> Diseño de producto <span>✦</span> Frontend <span>✦</span> Webs para negocios <span>✦</span> Herramientas de IA <span>✦</span> </div></div>
+<section><h2 class="rv">Lo que puedo hacer por ti</h2><div class="srv">
+<div class="rv"><em>01</em><h3>Diseño de producto</h3><p>Interfaces claras, sistemas visuales y flujos pensados para el usuario.</p></div>
+<div class="rv"><em>02</em><h3>Desarrollo frontend</h3><p>Webs responsivas, rápidas y con animaciones cuidadas.</p></div>
+<div class="rv"><em>03</em><h3>Webs para negocios</h3><p>Catálogos, pedidos por WhatsApp y paneles a la medida.</p></div>
+<div class="rv"><em>04</em><h3>Herramientas de IA</h3><p>Manejo las nuevas herramientas de IA para crear, iterar y entregar más rápido.</p></div>
+<div class="rv"><em>05</em><h3>Apps y dashboards</h3><p>Como Incidex, gestión de incidentes en edificios residenciales.</p></div></div></section>
+<section id="proyectos"><h2 class="rv">Webs que he creado</h2>
+<div class="tog rv" role="group" aria-label="Tipo de vista"><button data-m="d" class="on">🖥 Escritorio</button><button data-m="m">📱 Móvil</button></div>
+<div class="grid" id="grid" data-mode="d"></div></section>
+<section id="stack"><h2 class="rv">Mi stack</h2><div class="rain rv"><canvas id="rain" role="img" aria-label="Logos de mis herramientas: Vercel, GitHub, React, Next.js, Expo, HTML, JavaScript, Supabase, MySQL y SQLite"></canvas><button id="drop" class="pill">Soltar de nuevo ↻</button></div></section>
+<section id="sobre-mi" class="about"><h2 class="rv">Sobre mí</h2><div class="rv"><p>Soy Eliezer Cordero, nicaragüense emprendiendo en Panamá. Combino diseño de producto con desarrollo frontend para llevar ideas de un boceto a una web real, y manejo las nuevas herramientas de IA para trabajar más rápido sin perder calidad.</p></div></section>
+</main>
+<footer id="contacto"><a class="big" href="https://wa.me/50764193852" target="_blank" rel="noopener">Hablemos →</a>
+<div class="ct"><a class="pill" href="https://wa.me/50764193852" target="_blank" rel="noopener">WhatsApp +507 6419 3852</a><a class="pill" href="https://www.instagram.com/eliezer_ica/" target="_blank" rel="noopener">Instagram @eliezer_ica</a></div>
+<p>© 2026 Eliezer Cordero · Hecho en Panamá</p></footer>
+<a id="up" href="#inicio" aria-label="Volver al inicio">↑</a><script src="main.js"></script></body></html>
